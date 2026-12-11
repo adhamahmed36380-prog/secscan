@@ -382,29 +382,6 @@ The web interface is provided for convenience in **secure, trusted environments 
 
 ---
 
-**🇳🇴 Norsk:**
-
-**⚠️ ADVARSEL: Dette verktøyet er designet for LOKAL BRUK**
-
-SecScan analyserer kildekode og oppdager sårbarheter, noe som gjør det til et sensitivt sikkerhetsverktøy. **Ikke deploy dette som en offentlig nettjeneste** uten grundige sikkerhetstiltak.
-
-**Hvorfor?**
-- Brukere laster opp kildekode som inneholder hemmeligheter, passord og proprietær informasjon
-- Sårbarhetsrapporter inneholder sensitiv sikkerhetsinformasjon
-- Verktøyet blir et attraktivt mål for angripere
-- GDPR, NDA og compliance-krav
-
-**Anbefalt bruk:**
-- ✅ **Lokal utvikling** - Kjør på din egen maskin
-- ✅ **CI/CD pipelines** - GitHub Actions, GitLab CI (isolerte miljøer)
-- ✅ **On-premise deployment** - Interne bedriftsservere med tilgangskontroll
-- ⚠️ **Self-hosted** - Kun med streng autentisering, kryptering og nettverksisolering
-- ❌ **Offentlig cloud-hosting** - Ikke anbefalt uten omfattende sikkerhetstiltak
-
-Webgrensesnittet er laget for bekvemmelighet i **sikre, betrodde miljøer kun**.
-
----
-
 ## Architecture / Arkitektur
 
 ```
